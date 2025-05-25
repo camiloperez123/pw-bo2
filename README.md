@@ -29,6 +29,29 @@ Your app is ready to be deployed!
 
 See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
 
+---
+
+## Docker
+
+Puedes ejecutar esta aplicación usando Docker.  
+Asegúrate de tener [Docker](https://docs.docker.com/get-docker/) instalado.
+
+### Construir la imagen
+
+```bash
+docker build -t pw-bo2 .
+```
+
+### Ejecutar el contenedor
+
+```bash
+docker run -p 3000:3000 pw-bo2
+```
+
+Luego abre [http://localhost:3000](http://localhost:3000) en tu navegador.
+
+---
+
 ### `npm run eject`
 
 **Note: this is a one-way operation. Once you `eject`, you can't go back!**
